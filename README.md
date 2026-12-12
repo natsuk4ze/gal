@@ -263,15 +263,15 @@ await Gal.requestPermission(toAlbum: true);
 
 What Gal needs on each OS version. Windows needs no permissions.
 
-| Android                                                                                                                             | API 24–28 |   API 29   | API 30+ |
-| :---------------------------------------------------------------------------------------------------------------------------------- | :-------: | :--------: | :-----: |
-| [`WRITE_EXTERNAL_STORAGE`](https://developer.android.com/reference/android/Manifest.permission#WRITE_EXTERNAL_STORAGE)              |    ✅     | Album only |    —    |
-| [`requestLegacyExternalStorage`](https://developer.android.com/guide/topics/manifest/application-element#requestLegacyExternalStorage) |     —     | Album only |    —    |
+| Android                                                                                                                                | API 24–28 |          API 29         | API 30+ |
+| :------------------------------------------------------------------------------------------------------------------------------------- | :-------: | :---------------------: | :-----: |
+| [`WRITE_EXTERNAL_STORAGE`](https://developer.android.com/reference/android/Manifest.permission#WRITE_EXTERNAL_STORAGE)                 |     ✅     | When saving to an album |    —    |
+| [`requestLegacyExternalStorage`](https://developer.android.com/guide/topics/manifest/application-element#requestLegacyExternalStorage) |     —     | When saving to an album |    —    |
 
-| iOS and macOS                                                                                                                                   | iOS 13 | iOS 14+ and macOS 11+ |
-| :---------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-------------------: |
-| [`NSPhotoLibraryAddUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryaddusagedescription) |   —    |          ✅           |
-| [`NSPhotoLibraryUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryusagedescription)       |   ✅   |      Album only       |
+| iOS and macOS                                                                                                                                                | iOS 13 |  iOS 14+ and macOS 11+  |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :---------------------: |
+| [`NSPhotoLibraryAddUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryaddusagedescription) |   —    |            ✅            |
+| [`NSPhotoLibraryUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryusagedescription)       |   ✅    | When saving to an album |
 
 ### Errors
 
