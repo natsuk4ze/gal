@@ -116,7 +116,8 @@ runs:
 
           mkdir -p "$SDK_PATH"
           case "$archive" in
-            *.zip) unzip -q -o "$archive" -d "$SDK_PATH" ;;
+            # Git Bash on Windows has no unzip. The tar.exe of Windows (bsdtar) extracts zip files.
+            *.zip) if [ "$RUNNER_OS" = Windows ]; then "$(cygpath -uS)/tar.exe" -xf "$archive" -C "$SDK_PATH"; else unzip -q -o "$archive" -d "$SDK_PATH"; fi ;;
             *) tar -xf "$archive" -C "$SDK_PATH" ;;
           esac
           rm "$archive"
