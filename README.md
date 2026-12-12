@@ -263,18 +263,21 @@ await Gal.requestPermission(toAlbum: true);
 
 What Gal needs on each OS version:
 
-| Platform | Version   | Without `album`                     | With `album` (`toAlbum: true`)                              |
-| :------- | :-------- | :---------------------------------- | :---------------------------------------------------------- |
-| Android  | API 24–28 | `WRITE_EXTERNAL_STORAGE`            | `WRITE_EXTERNAL_STORAGE`                                    |
-| Android  | API 29    | None                                | `WRITE_EXTERNAL_STORAGE` and `requestLegacyExternalStorage` |
-| Android  | API 30+   | None                                | None                                                        |
-| iOS      | 13        | `NSPhotoLibraryUsageDescription`    | `NSPhotoLibraryUsageDescription`                            |
-| iOS      | 14+       | `NSPhotoLibraryAddUsageDescription` | `NSPhotoLibraryUsageDescription`                            |
-| macOS    | 11+       | `NSPhotoLibraryAddUsageDescription` | `NSPhotoLibraryUsageDescription`                            |
-| Windows  | 10+       | None                                | None                                                        |
+| Android                                                                                                                             | API 24–28 |   API 29   | API 30+ |
+| :---------------------------------------------------------------------------------------------------------------------------------- | :-------: | :--------: | :-----: |
+| [`WRITE_EXTERNAL_STORAGE`](https://developer.android.com/reference/android/Manifest.permission#WRITE_EXTERNAL_STORAGE)              |    ✅     | Album only |    —    |
+| [`requestLegacyExternalStorage`](https://developer.android.com/guide/topics/manifest/application-element#requestLegacyExternalStorage) |     —     | Album only |    —    |
 
-- **None** means that `hasPermission` always returns `true` and no dialog is shown.
-- With `album` on iOS 14+ and macOS, `hasPermission` also returns `true` when the user allows only limited access. See [`hasPermission`](https://pub.dev/documentation/gal/latest/gal/Gal/hasPermission.html).
+| iOS and macOS                                                                                                                                   | iOS 13 | iOS 14+ and macOS 11+ |
+| :---------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-------------------: |
+| [`NSPhotoLibraryAddUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryaddusagedescription) |   —    |          ✅           |
+| [`NSPhotoLibraryUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryusagedescription)       |   ✅   |      Album only       |
+
+✅ Needed &nbsp;·&nbsp; **Album only** Needed only for saving to an album (`album`, `toAlbum: true`) &nbsp;·&nbsp; — Not needed
+
+- Windows needs nothing.
+- On Windows, Android API 30+ and Android API 29 without an album, `hasPermission` always returns `true` and no dialog is shown.
+- When saving to an album on iOS 14+ and macOS, `hasPermission` also returns `true` if the user allows only limited access. See [`hasPermission`](https://pub.dev/documentation/gal/latest/gal/Gal/hasPermission.html).
 - Gal does not request `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO` or `READ_EXTERNAL_STORAGE`, so you don't need to add them for Gal. Google Play [limits the use](https://support.google.com/googleplay/android-developer/answer/14115180) of `READ_MEDIA_IMAGES` and `READ_MEDIA_VIDEO`.
 
 ### Errors
