@@ -263,19 +263,18 @@ await Gal.requestPermission(toAlbum: true);
 
 What Gal needs on each OS version:
 
-| Platform | Version   | Without `album`          | With `album` (`toAlbum: true`)                              |
-| :------- | :-------- | :----------------------- | :---------------------------------------------------------- |
-| Android  | API 24–28 | `WRITE_EXTERNAL_STORAGE` | `WRITE_EXTERNAL_STORAGE`                                    |
-| Android  | API 29    | None                     | `WRITE_EXTERNAL_STORAGE` and `requestLegacyExternalStorage` |
-| Android  | API 30+   | None                     | None                                                        |
-| iOS      | 13        | Read and write access    | Read and write access                                       |
-| iOS      | 14+       | Add-only access          | Read and write access                                       |
-| macOS    | 11+       | Add-only access          | Read and write access                                       |
-| Windows  | 10+       | None                     | None                                                        |
+| Platform | Version   | Without `album`                     | With `album` (`toAlbum: true`)                              |
+| :------- | :-------- | :---------------------------------- | :---------------------------------------------------------- |
+| Android  | API 24–28 | `WRITE_EXTERNAL_STORAGE`            | `WRITE_EXTERNAL_STORAGE`                                    |
+| Android  | API 29    | None                                | `WRITE_EXTERNAL_STORAGE` and `requestLegacyExternalStorage` |
+| Android  | API 30+   | None                                | None                                                        |
+| iOS      | 13        | `NSPhotoLibraryUsageDescription`    | `NSPhotoLibraryUsageDescription`                            |
+| iOS      | 14+       | `NSPhotoLibraryAddUsageDescription` | `NSPhotoLibraryUsageDescription`                            |
+| macOS    | 11+       | `NSPhotoLibraryAddUsageDescription` | `NSPhotoLibraryUsageDescription`                            |
+| Windows  | 10+       | None                                | None                                                        |
 
 - **None** means that `hasPermission` always returns `true` and no dialog is shown.
-- On iOS, add-only access shows the message of `NSPhotoLibraryAddUsageDescription`, and read and write access shows the message of `NSPhotoLibraryUsageDescription`.
-- On iOS 14+ and macOS, read and write access also counts as granted when the user allows only limited access. See [`hasPermission`](https://pub.dev/documentation/gal/latest/gal/Gal/hasPermission.html).
+- With `album` on iOS 14+ and macOS, `hasPermission` also returns `true` when the user allows only limited access. See [`hasPermission`](https://pub.dev/documentation/gal/latest/gal/Gal/hasPermission.html).
 - Gal does not request `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO` or `READ_EXTERNAL_STORAGE`, so you don't need to add them for Gal. Google Play [limits the use](https://support.google.com/googleplay/android-developer/answer/14115180) of `READ_MEDIA_IMAGES` and `READ_MEDIA_VIDEO`.
 
 ### Errors
