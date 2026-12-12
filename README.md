@@ -123,7 +123,7 @@ See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/exampl
 Add the following to `android/app/src/main/AndroidManifest.xml`:
 
 ```xml
-<!-- Required for API 28 and below, and for saving to an album on API 29 -->
+<!-- Required for API 28 and below, and albums on API 29 -->
 <uses-permission
     android:name="android.permission.WRITE_EXTERNAL_STORAGE"
     android:maxSdkVersion="29" />
@@ -261,7 +261,7 @@ await Gal.hasPermission(toAlbum: true);
 await Gal.requestPermission(toAlbum: true);
 ```
 
-What Gal needs on each OS version:
+What Gal needs on each OS version. Windows needs nothing.
 
 | Android                                                                                                                             | API 24–28 |   API 29   | API 30+ |
 | :---------------------------------------------------------------------------------------------------------------------------------- | :-------: | :--------: | :-----: |
@@ -272,13 +272,6 @@ What Gal needs on each OS version:
 | :---------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :-------------------: |
 | [`NSPhotoLibraryAddUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryaddusagedescription) |   —    |          ✅           |
 | [`NSPhotoLibraryUsageDescription`](https://developer.apple.com/documentation/bundleresources/information-property-list/nsphotolibraryusagedescription)       |   ✅   |      Album only       |
-
-✅ Needed &nbsp;·&nbsp; **Album only** Needed only for saving to an album (`album`, `toAlbum: true`) &nbsp;·&nbsp; — Not needed
-
-- Windows needs no permissions.
-- On Windows, Android API 30+ and Android API 29 without an album, `hasPermission` always returns `true` and no dialog is shown.
-- When saving to an album on iOS 14+ and macOS, `hasPermission` also returns `true` if the user allows only limited access. See [`hasPermission`](https://pub.dev/documentation/gal/latest/gal/Gal/hasPermission.html).
-- Gal does not request `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO` or `READ_EXTERNAL_STORAGE`, so you don't need to add them for Gal. Google Play [limits the use](https://support.google.com/googleplay/android-developer/answer/14115180) of `READ_MEDIA_IMAGES` and `READ_MEDIA_VIDEO`.
 
 ### Errors
 
