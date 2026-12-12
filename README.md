@@ -261,7 +261,7 @@ await Gal.hasPermission(toAlbum: true);
 await Gal.requestPermission(toAlbum: true);
 ```
 
-What Gal needs on each OS version. Windows needs nothing.
+What Gal needs on each OS version. Windows needs no permissions.
 
 | Android                                                                                                                             | API 24–28 |   API 29   | API 30+ |
 | :---------------------------------------------------------------------------------------------------------------------------------- | :-------: | :--------: | :-----: |
