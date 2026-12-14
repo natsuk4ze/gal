@@ -188,7 +188,7 @@ public class GalPlugin implements FlutterPlugin, MethodCallHandler, ActivityAwar
         }
     }
 
-    // This is necessary because FileUtils.java only checks up to 31 times to generate unique names.
+    // MediaStore gives up after 32 numbered names, so this adds its own number.
     // See: https://github.com/natsuk4ze/gal/issues/198
     private Uri getUniqueFileUri(ContentResolver resolver, ContentValues values, boolean isImage,
             String name, String extension) throws IllegalStateException {

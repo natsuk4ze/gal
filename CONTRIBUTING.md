@@ -1,34 +1,27 @@
 # 💚 Contribution Guide
 
-Welcome to the Gal contribution guide. Feel free to create issue or PR.
+Issues and pull requests are welcome.
 
-## 🙋‍♀️ Question
+## 🙋‍♀️ Questions
 
-First, read the [README](https://github.com/natsuk4ze/gal#readme) and [DeepWiki](https://deepwiki.com/natsuk4ze/gal) carefully. If that does not solve the problem,
-you can use the [Discussions](https://github.com/natsuk4ze/gal/discussions).
-  
-## 🐝 Others
+Read the [README](https://github.com/natsuk4ze/gal#readme) and [DeepWiki](https://deepwiki.com/natsuk4ze/gal) first. If they do not answer your question, ask in [Discussions](https://github.com/natsuk4ze/gal/discussions).
 
-You can use the [Issue](https://github.com/natsuk4ze/gal/issues).
-Basically, please submit the issue before the PR. However, if the change does not affect the plugin, 
-such as the following changes, the issue submission is exempt.
+## 🐝 Issues and pull requests
+
+Open an [issue](https://github.com/natsuk4ze/gal/issues) before a pull request, unless the change does not affect the plugin, such as a change to:
 
 - example code
 - markdown
 - comments
 
-> 💡 Creating an issue before submitting a PR may seem like a long way off, but in many cases, creating an issue is the quickest route to resolution, as submitting a direct PR takes longer to review.
+> 💡 A pull request without an issue takes longer to review, so an issue is usually the fastest way to a fix.
 
 ## 🎯 Management Policy
 
-### 1. Production-Ready Package.
+### 1. Ready for production
 
-This package should be of a quality suitable for use in production. 
-To ensure this, it is essential to conduct tests on all supported operating systems wherever possible.
+Gal must be good enough for production, so it is tested on every supported platform wherever possible.
 
-### 2. Maintainability > Backward compatibility.
+### 2. Maintainability over backward compatibility
 
-Prioritizing backward compatibility by expanding the code base and adding numerous test cases can decrease the project's maintainability, 
-potentially leading to neglect. Many community plugins have encountered this issue. 
-Therefore, to maintain the project's health, 
-we may sometimes choose to forgo compatibility with a minor portion of outdated devices, a necessary decision for the project's long-term success.
+Supporting every old device grows the code and the tests until the project is hard to maintain, which has left many community plugins abandoned. To stay healthy, Gal may drop a small share of old devices.

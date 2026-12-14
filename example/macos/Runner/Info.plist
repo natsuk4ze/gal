@@ -4,12 +4,12 @@
 <dict>
 	<!-- gal: Required -->
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>We need add only access to save medias</string>
+	<string>Save photos and videos to your library.</string>
 	<!-- gal: Required -->
 
 	<!-- gal: Required for saving to album -->
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>We need access to save medias</string>
+	<string>Save photos and videos to an album.</string>
 	<!-- gal: Required for saving to album -->
 	
 	<key>CFBundleDevelopmentRegion</key>

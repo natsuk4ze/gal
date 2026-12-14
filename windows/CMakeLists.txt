@@ -8,7 +8,7 @@ cmake_minimum_required(VERSION 3.14)
 set(PROJECT_NAME "gal")
 project(${PROJECT_NAME} LANGUAGES CXX)
 
-# Added by natsuk4ze for c++ 20
+# For co_await, which C++20 added
 set(CMAKE_CXX_STANDARD 20)
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent

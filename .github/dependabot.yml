@@ -17,15 +17,3 @@ updates:
       github-actions:
         patterns:
           - "*"
-  - package-ecosystem: "gradle"
-    directory: "/android"
-    schedule:
-      interval: "monthly"
-  - package-ecosystem: "swift"
-    directory: "/darwin"
-    schedule:
-      interval: "monthly"
-  - package-ecosystem: "nuget"
-    directory: "/windows"
-    schedule:
-      interval: "monthly"

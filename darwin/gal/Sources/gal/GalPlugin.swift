@@ -193,10 +193,8 @@ public class GalPlugin: NSObject, FlutterPlugin {
   }
 }
 
-/// Low iOS versions do not have an enum defined, so [rawValue] must be used.
-/// If [rawValue] is not defined either, no handle is possible.
-/// You can check Apple's documentation by replacing the [$caseName] of the following URL
-/// https://developer.apple.com/documentation/photokit/phphotoserror/code/$caseName
+/// PHPhotosError codes by raw value, since older iOS versions do not define some of them.
+/// See https://developer.apple.com/documentation/photokit/phphotoserror/code/<case name>
 enum PHErrorCode: Int {
   // [PHPhotosError.changeNotSupported]
   case changeNotSupported = 3300

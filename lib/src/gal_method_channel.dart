@@ -4,7 +4,7 @@ import 'package:gal/src/gal_exception.dart';
 
 import 'gal_platform_interface.dart';
 
-/// Plugin Communication
+/// The [GalPlatform] that calls the native code through a method channel.
 @immutable
 final class MethodChannelGal extends GalPlatform {
   final _methodChannel = const MethodChannel('gal');

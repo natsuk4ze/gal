@@ -1,39 +1,29 @@
 name: Feature request
-description: Suggest a new idea for gal.
+description: Suggest a new idea for Gal.
 labels: "✨ feature, \U0001F440 in triage"
 assignees: natsuk4ze
 body:
   - type: checkboxes
     attributes:
-      label: Did you check the documentation and it did not help?
+      label: Did you check the documentation?
       options:
-      - label: I have carefully read the [README](https://github.com/natsuk4ze/gal/blob/main/README.md)
+      - label: I have read the [README](https://github.com/natsuk4ze/gal/blob/main/README.md)
         required: true
-      - label: I have carefully searched the [existing documentation](https://deepwiki.com/natsuk4ze/gal)
+      - label: I have searched [DeepWiki](https://deepwiki.com/natsuk4ze/gal)
         required: true
-      - label: I have carefully searched the [existing answer](https://github.com/natsuk4ze/gal/discussions)
+      - label: I have searched [Discussions](https://github.com/natsuk4ze/gal/discussions)
         required: true
-      - label: I have carefully read the [contribution guide](https://github.com/natsuk4ze/gal/blob/main/CONTRIBUTING.md)
+      - label: I have read the [contribution guide](https://github.com/natsuk4ze/gal/blob/main/CONTRIBUTING.md)
         required: true
   - type: textarea
     attributes:
       label: Proposal
-      description: |
-        Briefly but precisely describe what you would like gal to be able to do.
-        Consider attaching code samples showing what you are imagining.
+      description: What you would like Gal to do. A code sample helps.
     validations:
       required: true
   - type: textarea
     attributes:
       label: Use case
-      description: |
-        Please tell us the problem you are running into that led to you wanting
-        a new feature.
-
-        Is your feature request related to a problem? Please give a clear and
-        concise description of what the problem is.
-
-        Describe the alternative solutions you've considered. Is there a other 
-        package that already solves this?
+      description: The problem that this would solve, and the alternatives you have considered, such as other packages.
     validations:
       required: true

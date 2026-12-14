@@ -69,9 +69,6 @@ If it saves you time, a like, a star or a sponsorship keeps it going.
 
 </div>
 
-Every function is tested on each platform, [automatically](https://github.com/natsuk4ze/gal/actions/workflows/ci.yml) wherever possible.
-Linux is available through [`gal_linux`](https://pub.dev/packages/gal_linux), a community plugin that is not officially endorsed.
-
 ## 📸 Demo
 
 <div align="center">
@@ -123,7 +120,7 @@ See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/exampl
 Add the following to `android/app/src/main/AndroidManifest.xml`:
 
 ```xml
-<!-- Required for API 28 and below, and albums on API 29 -->
+<!-- Required for API 28 and below, and for saving to an album on API 29 -->
 <uses-permission
     android:name="android.permission.WRITE_EXTERNAL_STORAGE"
     android:maxSdkVersion="29" />
@@ -164,10 +161,7 @@ See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/exampl
 <summary><b>Windows</b></summary>
 <br>
 
-Update [Visual Studio](https://visualstudio.microsoft.com) to the latest version to build with C++20.
-
-> 💡 If the build still fails, install the latest Windows SDK from
-> **Visual Studio Installer** → **Modify** → **Windows SDK**.
+Needs Windows SDK 10.0.22000 or later. The latest Visual Studio [set up for Flutter](https://docs.flutter.dev/platform-integration/windows/setup) already has it.
 
 </details>
 

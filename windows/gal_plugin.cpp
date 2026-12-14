@@ -39,7 +39,7 @@ struct Bytes {
   const int offset;
 };
 
-// https://support.microsoft.com/en-au/topic/graphic-file-types-c0374c44-71f8-45dc-a4d5-708064b5c99b
+// The image formats that putImageBytes detects from the first bytes.
 std::unordered_multimap<wstring, Bytes> extension_map = {
     {L"jpg", {{0xFF, 0xD8}, 0}},
     {L"gif", {{0x47, 0x49, 0x46}, 0}},
