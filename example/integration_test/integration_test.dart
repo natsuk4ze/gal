@@ -5,8 +5,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gal/gal.dart';
 
-/// Integration_test is required to test native code,
-/// but it is not necessary to build the widget.
+/// Tests the native code, which runs only in integration tests. No widget is
+/// needed.
 void main() {
   // [0, 0, 1, 1] looks like a 1x1 WBMP, which has no signature.
   for (final bytes in [

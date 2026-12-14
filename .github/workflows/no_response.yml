@@ -25,11 +25,10 @@ jobs:
           stale-issue-label: "💬 waiting for response"
           stale-pr-label: "💬 waiting for response"
           close-issue-message: >
-            Without additional information, we are unfortunately not sure how to
-            resolve this issue. We are therefore reluctantly going to close this
-            bug for now.
+            This issue has been waiting for a response for 30 days, so we are
+            closing it for now.
 
-            If you find this problem please file a new issue with the same description,
+            If the problem is still there, open a new issue with the details.
             Thanks for your contribution.
           close-pr-message: >
             This pull request has been waiting for a response for 30 days, so we
