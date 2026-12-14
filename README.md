@@ -120,7 +120,7 @@ See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/exampl
 Add the following to `android/app/src/main/AndroidManifest.xml`:
 
 ```xml
-<!-- Required for API 28 and below, and albums on API 29 -->
+<!-- Required for API 28 and below, and for saving to an album on API 29 -->
 <uses-permission
     android:name="android.permission.WRITE_EXTERNAL_STORAGE"
     android:maxSdkVersion="29" />
