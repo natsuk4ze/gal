@@ -164,10 +164,7 @@ See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/exampl
 <summary><b>Windows</b></summary>
 <br>
 
-Update [Visual Studio](https://visualstudio.microsoft.com) to the latest version to build with C++20.
-
-> 💡 If the build still fails, install the latest Windows SDK from
-> **Visual Studio Installer** → **Modify** → **Windows SDK**.
+Needs Windows SDK 10.0.22000 or later. The latest Visual Studio [set up for Flutter](https://docs.flutter.dev/platform-integration/windows/setup) already has it.
 
 </details>
 
