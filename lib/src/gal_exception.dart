@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-/// Every [Exception] that [Gal] throws should be this.
+/// The exception that [Gal] throws for every error.
 @immutable
 class GalException implements Exception {
   /// Creates a [GalException].
@@ -11,17 +11,15 @@ class GalException implements Exception {
     required this.stackTrace,
   });
 
-  /// Type of error.
-  ///
-  /// See: [GalExceptionType]
+  /// The type of the error.
   final GalExceptionType type;
 
-  /// Native code error information.
+  /// The error from the native code.
   final PlatformException platformException;
 
-  /// Stack trace of the error in dart side.
+  /// The stack trace on the Dart side.
   ///
-  /// The native code StackTrace is stored in [PlatformException.stacktrace].
+  /// The native one is in [PlatformException.stacktrace].
   final StackTrace stackTrace;
 
   /// Creates a [GalException] whose [type] matches [PlatformException.code].
@@ -47,13 +45,11 @@ class GalException implements Exception {
   }
 }
 
-/// Types of [GalException]
+/// The type of a [GalException].
 ///
-/// If the type cannot be determined, it will be [unexpected].
-/// In that case, you can get support by submitting
-/// an [issue](https://github.com/natsuk4ze/gal/issues)
-/// including all values of [GalException.platformException]
-/// and [GalException.stackTrace].
+/// If the type is not known, it is [unexpected]. Then
+/// [open an issue](https://github.com/natsuk4ze/gal/issues) with
+/// [GalException.platformException] and [GalException.stackTrace].
 enum GalExceptionType {
   /// When the app does not have permission to access the gallery.
   /// See: [Gal.hasPermission] and [Gal.requestPermission]

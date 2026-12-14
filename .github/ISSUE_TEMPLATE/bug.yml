@@ -5,28 +5,26 @@ assignees: natsuk4ze
 body:
   - type: checkboxes
     attributes:
-      label: Did you check the documentation and it did not help?
+      label: Did you check the documentation?
       options:
       - label: I have read the [README](https://github.com/natsuk4ze/gal/blob/main/README.md)
         required: true
-      - label: I have searched the [existing documentation](https://deepwiki.com/natsuk4ze/gal)
+      - label: I have searched [DeepWiki](https://deepwiki.com/natsuk4ze/gal)
         required: true
-      - label: I have searched the [existing answer](https://github.com/natsuk4ze/gal/discussions)
+      - label: I have searched [Discussions](https://github.com/natsuk4ze/gal/discussions)
         required: true
       - label: I have read the [contribution guide](https://github.com/natsuk4ze/gal/blob/main/CONTRIBUTING.md)
         required: true
   - type: textarea
     attributes:
       label: Overview
-      description: Please clarify what kind of bug it is.
-      placeholder: Description of the bug and paste the file where the error occurred here if necessary.
+      description: What happened, and what you expected.
     validations:
       required: true
   - type: textarea
     attributes:
       label: Steps to reproduce
-      description: |
-        Please tell us exactly how to reproduce the problem you are running into
+      description: How to reproduce the bug.
       placeholder: |
         Steps to reproduce:
         1. ...
@@ -37,7 +35,7 @@ body:
   - type: textarea
     attributes:
       label: Code sample
-      description: Please create a minimal reproducible sample
+      description: A minimal sample that reproduces the bug.
       value: |
         <details><summary>Code sample</summary>
 
@@ -51,7 +49,7 @@ body:
   - type: textarea
     attributes:
       label: Environment
-      description: Please show us your `flutter doctor -v` result.
+      description: The output of `flutter doctor -v`.
       value: |
         <details><summary>Logs</summary>
 
@@ -66,7 +64,7 @@ body:
   - type: textarea
     attributes:
       label: Logs
-      description: Please show the error log.
+      description: The error log.
       value: |
         <details><summary>Logs</summary>
 

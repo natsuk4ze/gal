@@ -69,9 +69,6 @@ If it saves you time, a like, a star or a sponsorship keeps it going.
 
 </div>
 
-Every function is tested on each platform, [automatically](https://github.com/natsuk4ze/gal/actions/workflows/ci.yml) wherever possible.
-Linux is available through [`gal_linux`](https://pub.dev/packages/gal_linux), a community plugin that is not officially endorsed.
-
 ## 📸 Demo
 
 <div align="center">
