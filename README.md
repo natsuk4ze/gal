@@ -1,75 +1,56 @@
 <div align="center">
 
-<img src="https://github.com/natsuk4ze/gal/raw/main/assets/logo.png" width="160" height="160" alt="Gal">
+<img src="https://github.com/natsuk4ze/gal/raw/main/assets/banner.png" alt="Gal">
 
-# Gal
-
-**Save images and videos to the photo gallery with a single line of Dart.**
+**Save images and videos to the photo gallery.**
 
 Android · iOS · macOS · Windows
 
-[![pub version](https://img.shields.io/pub/v/gal?style=flat-square&color=2E8B57&label=pub)](https://pub.dev/packages/gal)
-[![pub points](https://img.shields.io/pub/points/gal?style=flat-square&color=2E8B57)](https://pub.dev/packages/gal/score)
-[![CI](https://img.shields.io/github/actions/workflow/status/natsuk4ze/gal/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/natsuk4ze/gal/actions/workflows/ci.yml)
-[![license](https://img.shields.io/github/license/natsuk4ze/gal?style=flat-square&color=2E8B57)](https://github.com/natsuk4ze/gal/blob/main/LICENSE)
-<a href="https://deepwiki.com/natsuk4ze/gal"><picture><source srcset="https://img.shields.io/badge/Ask-DeepWiki-2E8B57?style=flat-square"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></picture></a>
-
-[**pub.dev**](https://pub.dev/packages/gal) &nbsp;·&nbsp;
-[**API Reference**](https://pub.dev/documentation/gal/latest/) &nbsp;·&nbsp;
-[**DeepWiki**](https://deepwiki.com/natsuk4ze/gal) &nbsp;·&nbsp;
-[**Example**](https://github.com/natsuk4ze/gal/blob/main/example/lib/main.dart) &nbsp;·&nbsp;
-[**Q&A**](https://github.com/natsuk4ze/gal/discussions/categories/q-a)
+[![pub version](https://img.shields.io/pub/v/gal?style=flat-square&labelColor=6B1028&color=F4D3D6&label=pub)](https://pub.dev/packages/gal)
+[![pub points](https://img.shields.io/pub/points/gal?style=flat-square&labelColor=6B1028&color=F4D3D6)](https://pub.dev/packages/gal/score)
+[![CI](https://img.shields.io/github/actions/workflow/status/natsuk4ze/gal/ci.yml?branch=main&style=flat-square&label=CI&labelColor=6B1028&color=F4D3D6)](https://github.com/natsuk4ze/gal/actions/workflows/ci.yml)
+[![license](https://img.shields.io/github/license/natsuk4ze/gal?style=flat-square&labelColor=6B1028&color=F4D3D6)](https://github.com/natsuk4ze/gal/blob/main/LICENSE)
+<a href="https://deepwiki.com/natsuk4ze/gal"><picture><source srcset="https://img.shields.io/badge/Ask-DeepWiki-F4D3D6?style=flat-square&labelColor=6B1028"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></picture></a>
 
 </div>
 
 <br>
 
 ```dart
-import 'package:gal/gal.dart';
-
-await Gal.putImage(path);       // Save an image file
-await Gal.putVideo(path);       // Save a video file
-await Gal.putImageBytes(bytes); // Save image bytes
-
-await Gal.hasPermission();      // Check the permission
-await Gal.requestPermission();  // Ask for the permission
+await Gal.putImage(path); // Save an image file
+await Gal.putVideo(path); // Save a video file
 ```
 
-## 💚 Support Gal
+## 🌹 Support Gal
 
 <div align="center">
 
-Gal is built and maintained by volunteers.<br>
-If it saves you time, a like, a star or a sponsorship keeps it going.
+If Gal saves you time, a like, a star or a sponsorship keeps it going.
 
-[![Like on pub.dev](https://img.shields.io/pub/likes/gal?style=for-the-badge&logo=dart&logoColor=white&label=Like%20on%20pub.dev&color=0175C2)](https://pub.dev/packages/gal)
-[![Star on GitHub](https://img.shields.io/github/stars/natsuk4ze/gal?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=2E8B57)](https://github.com/natsuk4ze/gal)
-[![Sponsor](https://img.shields.io/badge/Sponsor-natsuk4ze-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/natsuk4ze)
+[![Like on pub.dev](https://img.shields.io/pub/likes/gal?style=for-the-badge&logo=dart&logoColor=white&label=Like%20on%20pub.dev&labelColor=6B1028&color=F4D3D6)](https://pub.dev/packages/gal)
+[![Star on GitHub](https://img.shields.io/github/stars/natsuk4ze/gal?style=for-the-badge&logo=github&label=Star%20on%20GitHub&labelColor=6B1028&color=F4D3D6)](https://github.com/natsuk4ze/gal)
+[![Sponsor](https://img.shields.io/badge/Sponsor-natsuk4ze-F4D3D6?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=6B1028)](https://github.com/sponsors/natsuk4ze)
 
 </div>
 
-## ✨ Highlights
+## 🌹 Highlights
 
-- **Simple API** — Save with `putImage`, `putVideo` or `putImageBytes`. Each is a single static call.
-- **Ultra-lightweight** — No dependencies besides Flutter.
-- **Albums** — Save to a named album. It is created if it does not exist.
-- **Permissions built in** — Gal asks for access only when it needs it. Take control with `hasPermission` and `requestPermission`.
-- **Metadata kept** — EXIF and other metadata are saved along with the file.
-- **Typed errors** — Every failure is a `GalException` with a clear `GalExceptionType`.
-- **Easy to test** — Replace the platform with a fake in your unit tests.
-- **Tested in CI** — Integration tests run on Android, iOS, macOS and Windows.
+- **Simple API** — One static call per save.
+- **Ultra-lightweight** — A ~30 KB package with no dependencies besides Flutter.
+- **Permissions built in** — Asks for access only when it needs it.
+- **Typed errors** — Every failure comes with a `GalExceptionType`.
 
-## 📱 Platforms
+## 🌹 Platforms
 
 <div align="center">
 
 |             | Android | iOS | macOS | Windows | Linux |
 | :---------: | :-----: | :-: | :---: | :-----: | :---: |
-| **Minimum** | API 24  | 13  |  11   |   10    | [`gal_linux`](https://pub.dev/packages/gal_linux) |
+| **Minimum** | API 24  | 13  |  11   |   10    | Community plugin [`gal_linux`](https://pub.dev/packages/gal_linux) |
 
 </div>
 
-## 📸 Demo
+## 🌹 Demo
 
 <div align="center">
 
@@ -83,21 +64,19 @@ If it saves you time, a like, a star or a sponsorship keeps it going.
 
 </div>
 
-## 🚀 Getting Started
-
-### 1. Install
+## 🌹 Getting Started
 
 ```sh
 flutter pub add gal
 ```
 
-### 2. Set up each platform
+Then set up each platform.
 
 <details>
 <summary><b>iOS</b></summary>
 <br>
 
-Add the following keys to `ios/Runner/Info.plist`:
+Add to `ios/Runner/Info.plist`:
 
 ```xml
 <!-- Required -->
@@ -109,15 +88,13 @@ Add the following keys to `ios/Runner/Info.plist`:
 <string>Save photos and videos to an album.</string>
 ```
 
-See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/example/ios/Runner/Info.plist).
-
 </details>
 
 <details>
 <summary><b>Android</b></summary>
 <br>
 
-Add the following to `android/app/src/main/AndroidManifest.xml`:
+Add to `android/app/src/main/AndroidManifest.xml`:
 
 ```xml
 <!-- Required for API 28 and below, and for saving to an album on API 29 -->
@@ -129,9 +106,7 @@ Add the following to `android/app/src/main/AndroidManifest.xml`:
 <application android:requestLegacyExternalStorage="true">
 ```
 
-See the [example's AndroidManifest.xml](https://github.com/natsuk4ze/gal/blob/main/example/android/app/src/main/AndroidManifest.xml).
-
-> ⚠️ Android emulators with API below 29 need an SD card set up. Real devices don't.
+> Emulators below API 29 need an SD card. Real devices don't.
 
 </details>
 
@@ -139,7 +114,7 @@ See the [example's AndroidManifest.xml](https://github.com/natsuk4ze/gal/blob/ma
 <summary><b>macOS</b></summary>
 <br>
 
-Add the following keys to `macos/Runner/Info.plist`:
+Add to `macos/Runner/Info.plist`:
 
 ```xml
 <!-- Required -->
@@ -151,9 +126,7 @@ Add the following keys to `macos/Runner/Info.plist`:
 <string>Save photos and videos to an album.</string>
 ```
 
-See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/example/macos/Runner/Info.plist).
-
-> ⚠️ Flutter has a [known issue with loading Info.plist](https://github.com/flutter/flutter/issues/134191) that can cause permission denials or crashes when running from some code editors.
+> A [Flutter issue](https://github.com/flutter/flutter/issues/134191) can cause permission errors or crashes when running from some code editors.
 
 </details>
 
@@ -161,90 +134,31 @@ See the [example's Info.plist](https://github.com/natsuk4ze/gal/blob/main/exampl
 <summary><b>Windows</b></summary>
 <br>
 
-Needs Windows SDK 10.0.22000 or later. The latest Visual Studio [set up for Flutter](https://docs.flutter.dev/platform-integration/windows/setup) already has it.
+Needs Windows SDK 10.0.22000 or later, which Visual Studio [set up for Flutter](https://docs.flutter.dev/platform-integration/windows/setup) already has.
 
 </details>
 
-<details>
-<summary><b>Linux</b></summary>
-<br>
-
-Linux is not officially supported. Use the community plugin [`gal_linux`](https://pub.dev/packages/gal_linux).
-
-</details>
-
-## 💻 Usage
+## 🌹 Usage
 
 ### Save images and videos
 
 ```dart
-// From a file. The path must include the extension.
+// The path must include the extension.
 await Gal.putImage('$filePath');
-await Gal.putVideo('$filePath');
 
-// From bytes. The extension is detected from the bytes.
+// The extension is detected from the bytes.
 await Gal.putImageBytes(bytes, name: 'photo');
 
-// To an album. It is created if it does not exist.
-await Gal.putImage('$filePath', album: 'My Album');
+// Save to an album.
+await Gal.putVideo('$filePath', album: 'My Album');
 
-// Open the gallery app
+// Open the gallery app.
 await Gal.open();
 ```
 
-### Recipes
-
-<details>
-<summary><b>Download from the internet</b></summary>
-<br>
-
-```sh
-flutter pub add http
-```
-
-```dart
-final bytes = await http.readBytes(Uri.parse('$url'));
-await Gal.putImageBytes(bytes);
-```
-
-</details>
-
-<details>
-<summary><b>Take a photo</b></summary>
-<br>
-
-```sh
-flutter pub add image_picker
-```
-
-```dart
-final image = await ImagePicker().pickImage(source: ImageSource.camera);
-if (image != null) await Gal.putImage(image.path);
-```
-
-</details>
-
-<details>
-<summary><b>Record a video</b></summary>
-<br>
-
-```sh
-flutter pub add camera
-```
-
-```dart
-await controller.startVideoRecording();
-// ...
-final video = await controller.stopVideoRecording();
-await Gal.putVideo(video.path);
-```
-
-</details>
-
 ### Permissions
 
-`put` methods ask for permission when the app does not have it yet, so you don't need to request it beforehand.
-Request it yourself only to choose when the dialog appears, for example after showing your own explanation.
+`put` methods ask for permission when needed. Request it yourself only to choose when the dialog appears.
 
 ```dart
 final hasPermission = await Gal.hasPermission();
@@ -257,7 +171,7 @@ await Gal.requestPermission(toAlbum: true);
 
 ### Errors
 
-Every error is a `GalException`. Use its `type` to decide what to do.
+Every error is a `GalException` with a `type`.
 
 ```dart
 try {
@@ -267,20 +181,16 @@ try {
 }
 ```
 
-| `GalExceptionType`   | When                                                                                     |
-| :------------------- | :--------------------------------------------------------------------------------------- |
-| `permissionDenied`   | The app does not have permission to access the gallery.                                  |
-| `notEnoughSpace`     | The device does not have enough storage.                                                 |
-| `notSupportedFormat` | The OS does not support the file type or video codec. The path must include the extension. `putImage` and `putVideo` on Android and Windows do not look inside the file. |
-| `unexpected`         | Anything else. Please [open an issue](https://github.com/natsuk4ze/gal/issues) with `platformException` and `stackTrace`. |
+| `GalExceptionType`   |
+| :------------------- |
+| `permissionDenied`   |
+| `notEnoughSpace`     |
+| `notSupportedFormat` |
+| `unexpected`         |
 
 ### Testing
 
-Gal calls native code, which does not run in unit tests or widget tests.
-In most cases, wrap Gal in your own class and mock that class.
-
-To replace Gal itself, extend `GalPlatform` from `package:gal/gal_platform_interface.dart` and set it to `GalPlatform.instance`.
-Methods that the fake does not override throw `UnimplementedError`.
+Native code does not run in unit tests. Wrap Gal in your own class and mock it, or replace the platform with a fake:
 
 ```dart
 import 'package:flutter_test/flutter_test.dart';
@@ -299,33 +209,33 @@ void main() {
 }
 ```
 
-## 📚 Resources
+## 🌹 Resources
 
-- 🎯 [**Example**](https://github.com/natsuk4ze/gal/blob/main/example/lib/main.dart) — An app that uses every API
-- 📖 [**API Reference**](https://pub.dev/documentation/gal/latest/) — Documentation for every class and method
-- 🧠 [**DeepWiki**](https://deepwiki.com/natsuk4ze/gal) — How Gal works, explained by AI
-- 💬 [**Q&A**](https://github.com/natsuk4ze/gal/discussions/categories/q-a) — Ask questions
-- 💚 [**Contributing**](https://github.com/natsuk4ze/gal/blob/main/CONTRIBUTING.md) — How to send issues and PRs
+- [**Example**](https://github.com/natsuk4ze/gal/blob/main/example/lib/main.dart)
+- [**API Reference**](https://pub.dev/documentation/gal/latest/)
+- [**DeepWiki**](https://deepwiki.com/natsuk4ze/gal)
+- [**Q&A**](https://github.com/natsuk4ze/gal/discussions/categories/q-a)
+- [**Contributing**](https://github.com/natsuk4ze/gal/blob/main/CONTRIBUTING.md)
 
-Wrote an article about Gal? Let us know in [Discussions](https://github.com/natsuk4ze/gal/discussions) and we'll link it here.
+## 🌹 Trusted By
 
-## 🤝 Trusted By
-
-| Project | About | Stars |
-| :------ | :---- | :---: |
-| [**LocalSend**](https://github.com/localsend/localsend) | Share files to nearby devices | ![stars](https://img.shields.io/github/stars/localsend/localsend?style=flat-square&label=%E2%AD%90&color=2E8B57) |
-| [**Flutter Quill**](https://github.com/singerdmx/flutter-quill) | Rich text editor | ![stars](https://img.shields.io/github/stars/singerdmx/flutter-quill?style=flat-square&label=%E2%AD%90&color=2E8B57) |
-| [**Moodiary**](https://github.com/ZhuJHua/moodiary) | Diary app | ![stars](https://img.shields.io/github/stars/ZhuJHua/moodiary?style=flat-square&label=%E2%AD%90&color=2E8B57) |
-| [**Turms**](https://github.com/turms-im/turms) | Instant messaging engine | ![stars](https://img.shields.io/github/stars/turms-im/turms?style=flat-square&label=%E2%AD%90&color=2E8B57) |
-| [**Lotti**](https://github.com/matthiasn/lotti) | Private logbook with AI assistants | ![stars](https://img.shields.io/github/stars/matthiasn/lotti?style=flat-square&label=%E2%AD%90&color=2E8B57) |
-| [**Pho**](https://github.com/fregie/pho) | Photo sync to cloud storage | ![stars](https://img.shields.io/github/stars/fregie/pho?style=flat-square&label=%E2%AD%90&color=2E8B57) |
-| [**Stream Chat**](https://github.com/GetStream/stream-chat-flutter) | Chat SDK | ![stars](https://img.shields.io/github/stars/GetStream/stream-chat-flutter?style=flat-square&label=%E2%AD%90&color=2E8B57) |
-| [**Thunder**](https://github.com/thunder-app/thunder) | Lemmy client | ![stars](https://img.shields.io/github/stars/thunder-app/thunder?style=flat-square&label=%E2%AD%90&color=2E8B57) |
+| Project | Stars |
+| :------ | :---: |
+| [**LocalSend**](https://github.com/localsend/localsend) | ![stars](https://img.shields.io/github/stars/localsend/localsend?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
+| [**Flutter Quill**](https://github.com/singerdmx/flutter-quill) | ![stars](https://img.shields.io/github/stars/singerdmx/flutter-quill?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
+| [**Moodiary**](https://github.com/ZhuJHua/moodiary) | ![stars](https://img.shields.io/github/stars/ZhuJHua/moodiary?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
+| [**Turms**](https://github.com/turms-im/turms) | ![stars](https://img.shields.io/github/stars/turms-im/turms?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
+| [**Lotti**](https://github.com/matthiasn/lotti) | ![stars](https://img.shields.io/github/stars/matthiasn/lotti?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
+| [**Pho**](https://github.com/fregie/pho) | ![stars](https://img.shields.io/github/stars/fregie/pho?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
+| [**Stream Chat**](https://github.com/GetStream/stream-chat-flutter) | ![stars](https://img.shields.io/github/stars/GetStream/stream-chat-flutter?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
+| [**Thunder**](https://github.com/thunder-app/thunder) | ![stars](https://img.shields.io/github/stars/thunder-app/thunder?style=flat-square&label=GitHub&labelColor=6B1028&color=F4D3D6) |
 
 …and many more.
+
+<img src="https://github.com/natsuk4ze/gal/raw/main/assets/footer.png" alt="Gal">
 
 <br>
 
 <div align="center">
-<sub>Released under the <a href="https://github.com/natsuk4ze/gal/blob/main/LICENSE">BSD 3-Clause License</a> · Made with 💚 by <a href="https://github.com/natsuk4ze">@natsuk4ze</a></sub>
+<sub>Released under the <a href="https://github.com/natsuk4ze/gal/blob/main/LICENSE">BSD 3-Clause License</a> · Made with 🌹 by <a href="https://github.com/natsuk4ze">@natsuk4ze</a></sub>
 </div>
