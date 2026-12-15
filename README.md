@@ -21,7 +21,7 @@ await Gal.putImage(path); // Save an image file
 await Gal.putVideo(path); // Save a video file
 ```
 
-## 🌹 Support Gal
+## Support Gal
 
 <div align="center">
 
@@ -33,14 +33,14 @@ If Gal saves you time, a like, a star or a sponsorship keeps it going.
 
 </div>
 
-## 🌹 Highlights
+## Highlights
 
 - **Simple API** — One static call per save.
 - **Ultra-lightweight** — A ~30 KB package with no dependencies besides Flutter.
 - **Permissions built in** — Asks for access only when it needs it.
 - **Typed errors** — Every failure comes with a `GalExceptionType`.
 
-## 🌹 Platforms
+## Platforms
 
 <div align="center">
 
@@ -50,7 +50,7 @@ If Gal saves you time, a like, a star or a sponsorship keeps it going.
 
 </div>
 
-## 🌹 Demo
+## Demo
 
 <div align="center">
 
@@ -64,7 +64,7 @@ If Gal saves you time, a like, a star or a sponsorship keeps it going.
 
 </div>
 
-## 🌹 Getting Started
+## Getting Started
 
 ```sh
 flutter pub add gal
@@ -138,7 +138,7 @@ Needs Windows SDK 10.0.22000 or later, which Visual Studio [set up for Flutter](
 
 </details>
 
-## 🌹 Usage
+## Usage
 
 ### Save images and videos
 
@@ -209,7 +209,7 @@ void main() {
 }
 ```
 
-## 🌹 Resources
+## Resources
 
 - [**Example**](https://github.com/natsuk4ze/gal/blob/main/example/lib/main.dart)
 - [**API Reference**](https://pub.dev/documentation/gal/latest/)
@@ -217,7 +217,7 @@ void main() {
 - [**Q&A**](https://github.com/natsuk4ze/gal/discussions/categories/q-a)
 - [**Contributing**](https://github.com/natsuk4ze/gal/blob/main/CONTRIBUTING.md)
 
-## 🌹 Trusted By
+## Trusted By
 
 | Project | Stars |
 | :------ | :---: |
@@ -237,5 +237,5 @@ void main() {
 <br>
 
 <div align="center">
-<sub>Released under the <a href="https://github.com/natsuk4ze/gal/blob/main/LICENSE">BSD 3-Clause License</a> · Made with 🌹 by <a href="https://github.com/natsuk4ze">@natsuk4ze</a></sub>
+<sub>Released under the <a href="https://github.com/natsuk4ze/gal/blob/main/LICENSE">BSD 3-Clause License</a> · Made by <a href="https://github.com/natsuk4ze">@natsuk4ze</a></sub>
 </div>
