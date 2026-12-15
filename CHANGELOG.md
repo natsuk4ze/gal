@@ -1,3 +1,10 @@
+## 3.0.2
+
+No code changes.
+
+* Update the outdated docs and comments throughout, and refresh the README #399 #400 #404 #406 #407 #409
+* Fix the comment of the Android setup: `WRITE_EXTERNAL_STORAGE` is needed on API 28 and below, and on API 29 only for saving to an album #402
+
 ## 3.0.1
 
 * **Reduce the package size by 88%, from 248 KB to 30 KB**, by leaving the platform folders and assets of the example out of the published package #379
