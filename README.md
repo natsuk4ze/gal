@@ -221,14 +221,14 @@ void main() {
 
 | Project | Stars |
 | :------ | :---: |
-| [**LocalSend**](https://github.com/localsend/localsend) | ![stars](https://img.shields.io/github/stars/localsend/localsend?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
-| [**Flutter Quill**](https://github.com/singerdmx/flutter-quill) | ![stars](https://img.shields.io/github/stars/singerdmx/flutter-quill?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
-| [**Moodiary**](https://github.com/ZhuJHua/moodiary) | ![stars](https://img.shields.io/github/stars/ZhuJHua/moodiary?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
-| [**Turms**](https://github.com/turms-im/turms) | ![stars](https://img.shields.io/github/stars/turms-im/turms?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
-| [**Lotti**](https://github.com/matthiasn/lotti) | ![stars](https://img.shields.io/github/stars/matthiasn/lotti?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
-| [**Pho**](https://github.com/fregie/pho) | ![stars](https://img.shields.io/github/stars/fregie/pho?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
-| [**Stream Chat**](https://github.com/GetStream/stream-chat-flutter) | ![stars](https://img.shields.io/github/stars/GetStream/stream-chat-flutter?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
-| [**Thunder**](https://github.com/thunder-app/thunder) | ![stars](https://img.shields.io/github/stars/thunder-app/thunder?style=flat-square&label=GitHub&labelColor=F4D3D6&color=6B1028) |
+| [**LocalSend**](https://github.com/localsend/localsend) | ![stars](https://img.shields.io/github/stars/localsend/localsend?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
+| [**Flutter Quill**](https://github.com/singerdmx/flutter-quill) | ![stars](https://img.shields.io/github/stars/singerdmx/flutter-quill?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
+| [**Moodiary**](https://github.com/ZhuJHua/moodiary) | ![stars](https://img.shields.io/github/stars/ZhuJHua/moodiary?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
+| [**Turms**](https://github.com/turms-im/turms) | ![stars](https://img.shields.io/github/stars/turms-im/turms?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
+| [**Lotti**](https://github.com/matthiasn/lotti) | ![stars](https://img.shields.io/github/stars/matthiasn/lotti?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
+| [**Pho**](https://github.com/fregie/pho) | ![stars](https://img.shields.io/github/stars/fregie/pho?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
+| [**Stream Chat**](https://github.com/GetStream/stream-chat-flutter) | ![stars](https://img.shields.io/github/stars/GetStream/stream-chat-flutter?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
+| [**Thunder**](https://github.com/thunder-app/thunder) | ![stars](https://img.shields.io/github/stars/thunder-app/thunder?style=flat-square&label=%E2%AD%90&labelColor=F4D3D6&color=6B1028) |
 
 …and many more.
 
