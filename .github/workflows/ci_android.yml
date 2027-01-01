@@ -44,7 +44,7 @@ jobs:
           distribution: temurin
 
       - name: Gradle cache
-        uses: gradle/actions/setup-gradle@v6.4.1
+        uses: gradle/actions/setup-gradle@v6.5.0
 
       # On API 24 and 25, a streamed adb install sometimes never finishes. The APK reaches PackageManager
       # through a pseudo-terminal, and its last bytes stay in the emulator kernel (PackageManager waits in

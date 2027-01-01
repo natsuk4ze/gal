@@ -43,6 +43,6 @@ jobs:
           channel: stable
       - name: Install dependencies
         run: flutter pub get
-      - uses: dart-lang/setup-dart@v1.8.2
+      - uses: dart-lang/setup-dart@v1.9.0
       - name: Publish
         run: dart pub publish --force
